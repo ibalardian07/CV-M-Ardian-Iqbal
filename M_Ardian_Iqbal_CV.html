@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Ardian Iqbal - Junior Full-Stack Web Developer</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .section-divider { border-bottom: 2px solid #1e3a5f; }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen py-8 px-4">
+
+  <!-- ============================================================
+       CV MUHAMMAD ARDIAN IQBAL
+       Junior Full-Stack Web Developer
+       Dibuat menggunakan Tailwind CSS
+  ============================================================ -->
+
+  <div class="max-w-3xl mx-auto bg-white shadow-lg rounded-lg overflow-hidden">
+
+    <!-- ── HEADER / PROFIL ── -->
+    <!-- a. Foto diri | Heading H1 | Tabel kontak -->
+    <header class="bg-[#1e3a5f] text-white px-8 py-7">
+      <div class="flex items-start gap-6">
+
+        <!-- a. Image / Foto Diri -->
+        <div class="flex-shrink-0">
+          <img
+            src="https://ui-avatars.com/api/?name=Muhammad+Ardian+Iqbal&size=120&background=3b82f6&color=fff&bold=true&font-size=0.33"
+            alt="Foto Muhammad Ardian Iqbal"
+            class="w-28 h-32 object-cover rounded-md border-2 border-blue-300"
+          />
+        </div>
+
+        <!-- Info nama + kontak -->
+        <div class="flex-1">
+          <!-- c. Heading H1 -->
+          <h1 class="text-2xl font-bold tracking-wide mb-3 uppercase">Muhammad Ardian Iqbal</h1>
+
+          <!-- d. Text formatting: <strong>, <em> -->
+          <p class="text-blue-200 text-sm mb-4 italic">
+            <em><strong>Junior Full-Stack Web Developer</strong></em>
+          </p>
+
+          <!-- g. Tabel 1: Informasi Kontak -->
+          <table class="text-sm w-full border-collapse">
+            <tbody>
+              <tr>
+                <td class="font-semibold pr-3 py-0.5 text-blue-100 whitespace-nowrap">Alamat</td>
+                <td class="text-white py-0.5">: Jln. Sadar Timur, Lubuk Pakam, Deli Serdang</td>
+              </tr>
+              <tr>
+                <td class="font-semibold pr-3 py-0.5 text-blue-100 whitespace-nowrap">WhatsApp</td>
+                <td class="py-0.5">
+                  <!-- e. Link eksternal 1 -->
+                  <a href="https://wa.me/6287782472740" target="_blank" class="text-blue-300 hover:underline">
+                    : +62 877-8247-2740
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td class="font-semibold pr-3 py-0.5 text-blue-100 whitespace-nowrap">E-mail</td>
+                <td class="py-0.5">
+                  <!-- e. Link eksternal 2 -->
+                  <a href="mailto:m.ardianiqbal26@gmail.com" class="text-blue-300 hover:underline">
+                    : m.ardianiqbal26@gmail.com
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td class="font-semibold pr-3 py-0.5 text-blue-100 whitespace-nowrap">LinkedIn</td>
+                <td class="py-0.5">
+                  <!-- e. Link eksternal 3 -->
+                  <a href="https://linkedin.com/in/ibalardian/" target="_blank" class="text-blue-300 hover:underline">
+                    : linkedin.com/in/ibalardian/
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td class="font-semibold pr-3 py-0.5 text-blue-100 whitespace-nowrap">Portofolio</td>
+                <td class="py-0.5">
+                  <!-- e. Link eksternal 4 (bonus) -->
+                  <a href="https://ibalardian.me/" target="_blank" class="text-blue-300 hover:underline">
+                    : ibalardian.me
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </header>
+
+    <!-- ── KONTEN UTAMA ── -->
+    <main class="px-8 py-6 space-y-7">
+
+      <!-- ── TENTANG SAYA ── -->
+      <!-- b. Minimal 2 paragraf deskripsi diri -->
+      <section id="tentang">
+        <!-- c. Heading H2 -->
+        <h2 class="text-base font-bold uppercase text-[#1e3a5f] section-divider pb-1 mb-3 tracking-wider">
+          Tentang Saya
+        </h2>
+
+        <!-- b. Paragraf 1 -->
+        <p class="text-sm text-gray-700 leading-relaxed text-justify mb-3">
+          Lulusan sekolah kejuruan dengan fokus di bidang <strong>Pengembangan Website</strong> dan
+          <strong>Administrasi Perkantoran</strong>. Memiliki pengalaman membangun aplikasi web dari
+          desain <em>UI/UX</em> hingga integrasi API. Terbiasa bekerja secara detail, berkolaborasi
+          dalam tim, dan terus belajar teknologi baru untuk memberikan solusi terbaik.
+        </p>
+
+        <!-- b. Paragraf 2 -->
+        <p class="text-sm text-gray-700 leading-relaxed text-justify">
+          Saya memiliki <u>semangat belajar yang tinggi</u> dan siap berkontribusi secara profesional
+          dalam lingkungan kerja yang dinamis. Selain pengembangan web, saya juga memiliki ketertarikan
+          di bidang <strong>desain grafis</strong>, <em>SEO</em>, dan pengelolaan konten digital.
+          Saya percaya bahwa kombinasi antara kemampuan teknis dan kreativitas adalah kunci
+          menghasilkan produk digital yang berkualitas.
+        </p>
+      </section>
+
+
+      <!-- ── KEMAMPUAN ── -->
+      <section id="kemampuan">
+        <!-- c. Heading H2 -->
+        <h2 class="text-base font-bold uppercase text-[#1e3a5f] section-divider pb-1 mb-3 tracking-wider">
+          Kemampuan
+        </h2>
+
+        <!-- h. List 1: unordered list kemampuan -->
+        <div class="space-y-2 text-sm text-gray-700">
+          <div>
+            <span class="font-semibold text-[#1e3a5f]">Front-end:</span>
+            <ul class="list-disc list-inside ml-3 mt-1 space-y-0.5">
+              <li>Cascading Style Sheets (CSS)</li>
+              <li>Bootstrap CSS, <strong>Tailwind CSS</strong></li>
+              <li>Vanilla JS, jQuery, <strong>React Js</strong></li>
+            </ul>
+          </div>
+          <div class="mt-2">
+            <span class="font-semibold text-[#1e3a5f]">Back-end:</span>
+            <ul class="list-disc list-inside ml-3 mt-1 space-y-0.5">
+              <li>PHP Native, <strong>Codeigniter</strong>, <strong>Laravel</strong></li>
+              <li>MySQL, Integrasi API</li>
+            </ul>
+          </div>
+          <div class="mt-2">
+            <span class="font-semibold text-[#1e3a5f]">Tools:</span>
+            <ul class="list-disc list-inside ml-3 mt-1 space-y-0.5">
+              <li>Claude AI, ChatGPT, Github Copilot</li>
+              <li>Figma, Canva, Git, Microsoft Office, Blogger, WordPress</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── PENGALAMAN KERJA ── -->
+      <section id="pengalaman">
+        <!-- c. Heading H2 -->
+        <h2 class="text-base font-bold uppercase text-[#1e3a5f] section-divider pb-1 mb-3 tracking-wider">
+          Pengalaman Kerja
+        </h2>
+
+        <!-- Freelancer -->
+        <div class="mb-5">
+          <!-- c. Heading H3 -->
+          <h3 class="text-sm font-bold text-gray-900">Full-Stack Web Developer</h3>
+          <div class="flex justify-between items-center">
+            <span class="text-sm text-gray-600 italic">Freelancer &mdash; Remote</span>
+            <span class="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded">Januari 2024 &ndash; Sekarang</span>
+          </div>
+          <!-- h. List 2: ordered list tugas -->
+          <ol class="list-decimal list-inside text-sm text-gray-700 mt-2 space-y-0.5 ml-2">
+            <li>Mendesain UI/UX website sesuai dengan kebutuhan</li>
+            <li>Melakukan pengembangan website</li>
+            <li>Mengintegrasikan API sesuai dengan kebutuhan</li>
+            <li>Melakukan desain grafis untuk kebutuhan konten website</li>
+            <li>Melakukan pemeliharaan server untuk memastikan kinerja dan keamanan</li>
+          </ol>
+        </div>
+
+        <!-- RG Management -->
+        <div class="mb-5">
+          <h3 class="text-sm font-bold text-gray-900">Full-Stack Web Developer</h3>
+          <div class="flex justify-between items-center">
+            <span class="text-sm text-gray-600 italic">RG Management (RGTOPUP.ID) &mdash; Remote</span>
+            <span class="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded">Oktober 2024 &ndash; Januari 2025</span>
+          </div>
+          <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-0.5 ml-2">
+            <li>Melakukan desain UI/UX website perusahaan</li>
+            <li>Membangun website sesuai dengan kebutuhan perusahaan</li>
+            <li>Mengintegrasikan API Payment Gateway dan Vendor Layanan</li>
+            <li>Melakukan desain grafis untuk produk dan konten</li>
+            <li>Mengelola layanan, produk dan transaksi pada website</li>
+          </ul>
+        </div>
+
+        <!-- Gama Digital Payment -->
+        <div class="mb-5">
+          <h3 class="text-sm font-bold text-gray-900">Full-Stack Web Developer</h3>
+          <div class="flex justify-between items-center">
+            <span class="text-sm text-gray-600 italic">Gama Digital Payment (GAMAPAY.ID) &mdash; Remote</span>
+            <span class="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded">Maret 2024 &ndash; Juni 2024</span>
+          </div>
+          <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-0.5 ml-2">
+            <li>Melakukan desain UI/UX website perusahaan</li>
+            <li>Membangun website sesuai dengan kebutuhan perusahaan</li>
+            <li>Mengintegrasikan API Payment Gateway dan Vendor Layanan</li>
+            <li>Melakukan desain grafis untuk produk dan konten</li>
+            <li>Mengelola layanan, produk dan transaksi pada website</li>
+          </ul>
+        </div>
+
+        <!-- CSR Auto Film -->
+        <div class="mb-5">
+          <h3 class="text-sm font-bold text-gray-900">SEO Copywriter &amp; Admin Support</h3>
+          <div class="flex justify-between items-center">
+            <span class="text-sm text-gray-600 italic">CSR Auto Film &mdash; Jakarta Barat, DKI Jakarta</span>
+            <span class="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded">Juni 2022 &ndash; September 2022</span>
+          </div>
+          <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-0.5 ml-2">
+            <li>Membuat artikel yang sesuai dengan topik website</li>
+            <li>Meningkatkan kualitas backlink domain website</li>
+            <li>Melakukan desain grafis untuk konten website</li>
+            <li>Meningkatkan kualitas SEO (Search Engine Optimization)</li>
+          </ul>
+        </div>
+
+        <!-- Blog Owner -->
+        <div class="mb-1">
+          <h3 class="text-sm font-bold text-gray-900">Blog Owner</h3>
+          <div class="flex justify-between items-center">
+            <span class="text-sm text-gray-600 italic">Note-iqbal26.com &mdash; Remote</span>
+            <span class="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded">2018 &ndash; 2021</span>
+          </div>
+          <ul class="list-disc list-inside text-sm text-gray-700 mt-2 space-y-0.5 ml-2">
+            <li>Mengelola dan memelihara blog pribadi serta pembaruan konten</li>
+            <li>Membuat dan mengedit artikel yang menarik untuk menarik pembaca</li>
+            <li>Menerapkan strategi SEO untuk meningkatkan visibilitas situs web</li>
+            <li>Menganalisis wawasan audiens dan mengadaptasi strategi konten</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ── PENDIDIKAN ── -->
+      <section id="pendidikan">
+        <!-- c. Heading H2 -->
+        <h2 class="text-base font-bold uppercase text-[#1e3a5f] section-divider pb-1 mb-3 tracking-wider">
+          Pendidikan
+        </h2>
+
+        <!-- g. Tabel 2: Riwayat Pendidikan -->
+        <table class="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+          <thead class="bg-[#1e3a5f] text-white">
+            <tr>
+              <th class="text-left px-4 py-2 font-semibold">Institusi</th>
+              <th class="text-left px-4 py-2 font-semibold">Jurusan / Program</th>
+              <th class="text-left px-4 py-2 font-semibold">Periode</th>
+              <th class="text-left px-4 py-2 font-semibold">Keterangan</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-t border-gray-200 bg-white">
+              <td class="px-4 py-2 font-medium">Universitas Siber Asia</td>
+              <td class="px-4 py-2">Informatika</td>
+              <td class="px-4 py-2 whitespace-nowrap">Agu 2025 &ndash; Sekarang</td>
+              <td class="px-4 py-2"><span class="text-green-600 font-semibold">Aktif</span></td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-gray-50">
+              <td class="px-4 py-2 font-medium">SMKN 1 Beringin</td>
+              <td class="px-4 py-2">Rekayasa Perangkat Lunak</td>
+              <td class="px-4 py-2 whitespace-nowrap">Jul 2019 &ndash; Mei 2022</td>
+              <td class="px-4 py-2">Nilai Akhir: <strong>89.91</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ── SERTIFIKASI ── -->
+      <section id="sertifikasi">
+        <!-- c. Heading H2 -->
+        <h2 class="text-base font-bold uppercase text-[#1e3a5f] section-divider pb-1 mb-3 tracking-wider">
+          Sertifikasi
+        </h2>
+
+        <!-- g. Tabel 3: Sertifikasi -->
+        <table class="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
+          <thead class="bg-[#1e3a5f] text-white">
+            <tr>
+              <th class="text-left px-3 py-2 font-semibold">Nama Sertifikat</th>
+              <th class="text-left px-3 py-2 font-semibold">Penerbit</th>
+              <th class="text-left px-3 py-2 font-semibold">ID</th>
+              <th class="text-left px-3 py-2 font-semibold">Tanggal</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-t border-gray-200 bg-white">
+              <td class="px-3 py-2">Belajar Dasar AI</td>
+              <td class="px-3 py-2">Dicoding</td>
+              <td class="px-3 py-2 font-mono text-xs">6RPNG45L8Z2M</td>
+              <td class="px-3 py-2 whitespace-nowrap">Sep 2025</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-gray-50">
+              <td class="px-3 py-2">Belajar Dasar Cloud dan Gen AI di AWS</td>
+              <td class="px-3 py-2">Dicoding</td>
+              <td class="px-3 py-2 font-mono text-xs">MRZM68K3KPYQ</td>
+              <td class="px-3 py-2 whitespace-nowrap">Sep 2025</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-white">
+              <td class="px-3 py-2">Administrasi Perkantoran</td>
+              <td class="px-3 py-2">LKP Utama Jaya</td>
+              <td class="px-3 py-2 font-mono text-xs">547/LKP.UJ/II/2025</td>
+              <td class="px-3 py-2 whitespace-nowrap">Feb 2025</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-gray-50">
+              <td class="px-3 py-2">Uji Kompetensi Siswa Pemrograman Website</td>
+              <td class="px-3 py-2">SMKN 1 Beringin</td>
+              <td class="px-3 py-2 font-mono text-xs">-</td>
+              <td class="px-3 py-2 whitespace-nowrap">Mei 2022</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-white">
+              <td class="px-3 py-2">LKS Provinsi Bidang Web Technologies</td>
+              <td class="px-3 py-2">Dinas Pendidikan Prov. Sumut</td>
+              <td class="px-3 py-2 font-mono text-xs">421.5/6818/BID.SMK/X/2021</td>
+              <td class="px-3 py-2 whitespace-nowrap">Okt 2021</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-gray-50">
+              <td class="px-3 py-2">Praktek Kerja Industri Pemrograman Website</td>
+              <td class="px-3 py-2">LKP Utama Jaya</td>
+              <td class="px-3 py-2 font-mono text-xs">-</td>
+              <td class="px-3 py-2 whitespace-nowrap">Jun 2021</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-white">
+              <td class="px-3 py-2">Kursus PHP</td>
+              <td class="px-3 py-2">Progate</td>
+              <td class="px-3 py-2 font-mono text-xs">aebb7146r40ct9</td>
+              <td class="px-3 py-2 whitespace-nowrap">Des 2021</td>
+            </tr>
+            <tr class="border-t border-gray-200 bg-gray-50">
+              <td class="px-3 py-2">Kursus HTML &amp; CSS</td>
+              <td class="px-3 py-2">Progate</td>
+              <td class="px-3 py-2 font-mono text-xs">998608e0qjmty9</td>
+              <td class="px-3 py-2 whitespace-nowrap">Nov 2020</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer class="bg-[#1e3a5f] text-blue-200 text-center text-xs py-4 mt-2">
+      &copy; 2025 Muhammad Ardian Iqbal &mdash;
+      <a href="https://ibalardian.me/" target="_blank" class="underline hover:text-white">ibalardian.me</a>
+    </footer>
+
+  </div><!-- end .max-w-3xl -->
+
+</body>
+</html>
